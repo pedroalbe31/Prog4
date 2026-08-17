@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Currículo Web</title>
+    <!-- Link para o CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho da página -->
+    <header>
+        <div class="header-content">
+            <h1 id="tituloPrincipal">Meu Currículo</h1>
+            <p>Desenvolvedor Web</p>
+        </div>
+        <!-- Elemento Canvas -->
+        <canvas id="meuCanvas" width="60" height="60" aria-label="Ilustração de habilidade"></canvas>
+        <button id="btnTema">Trocar Tema</button>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- Apresentação -->
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <img src="https://picsum.photos/150" alt="Minha foto de perfil" class="perfil-img">
+            <p>Desenvolvedor focado em criar páginas web estruturadas, acessíveis e interativas.</p>
+        </section>
+
+        <!-- Lista de habilidades -->
+        <section id="habilidades">
+            <h2>Habilidades Técnicas</h2>
+            <ul>
+                <li>HTML5 Semântico</li>
+                <li>CSS3 & Flexbox</li>
+                <li>JavaScript Básico</li>
+            </ul>
+        </section>
+
+        <!-- Artigo com mídia de áudio -->
+        <article id="portfolio">
+            <h2>Portfólio em Áudio</h2>
+            <p>Ouça uma breve apresentação sobre meus projetos.</p>
+            <audio controls>
+                <!-- Caminho apontando para a pasta media -->
+                <source src="media/video.mp4" type="audio/mpeg">
+                Seu navegador não suporta o elemento de áudio. Descrição textual: Áudio de apresentação das minhas experiências profissionais.
+            </audio>
+        </article>
+
+        <!-- Seção com formulário simples e interação -->
+        <section id="interacao">
+            <h2>Deixe uma mensagem</h2>
+            <input type="text" id="nomeInput" placeholder="Digite seu nome">
+            <button id="btnSaudacao">Enviar</button>
+            <p id="mensagemSaudacao"></p>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Contato: <a href="mailto:email@exemplo.com">E-mail</a> | <a href="https://linkedin.com" target="_blank">LinkedIn</a></p>
+        <p id="contadorVisitas"></p>
+    </footer>
+
+    <!-- Script JS externo -->
+    <script src="script.js"></script>
+</body>
+</html>
